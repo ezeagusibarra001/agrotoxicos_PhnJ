@@ -1,0 +1,12 @@
+parametro	valor
+centro_caja	(209.275, 180.296, 204.934)
+tamano_caja	(22.0, 22.0, 22.0)
+exhaustividad	32
+num_modos	9
+semillas	5
+programa	AutoDock Vina 1.2.5
+preparacion	Open Babel 3.2.1, pH 7.4, cargas Gasteiger
+redocking[PhnJ aislado (monómero)]_mejor_rmsd	2.24
+redocking[PhnJ aislado (monómero)]_rmsd_modo1	3.78
+redocking[PhnJ+PhnI (sitio completo)]_mejor_rmsd	0.54
+redocking[PhnJ+PhnI (sitio completo)]_rmsd_modo1	0.54
