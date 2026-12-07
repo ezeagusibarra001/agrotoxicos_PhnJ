@@ -1,0 +1,6 @@
+id	organismo	residuos_molde	posiciones_identicas	sustituciones	identidad_con_molde_pct	residuos_candidato	cobertura_modelo_pct	energia_inicial_kJ	energia_final_kJ	rama_favorecida_pct	rama_permitida_pct	rama_atipica_pct	rama_n_atipicos	choques_<2.2A	rmsd_vs_molde	tm_vs_molde	rmsd_vs_alphafold	tm_vs_alphafold	plddt_medio_alphafold
+PANT_LMG5342_A0ACE3JHC5	Pantoea ananatis LMG 5342	278	246	32	88.5	282	98.6	17242.0	-51154.9	98.19	1.81	0.0	0	0	0.404	0.9957			
+AGRO_C58_A9CKM0	Agrobacterium fabrum C58	278	211	67	75.9	300	92.7	42219.8	-50661.3	97.83	2.17	0.0	0	0	0.471	0.9942	1.449	0.9104	92.7
+CHLDO_WP_003507325_1	Agrobacterium tumefaciens CHLDO	278	210	68	75.5	300	92.7	1110218.6	-50486.0	96.74	3.26	0.0	0	0	0.518	0.993			
+ACHR_XYL_A0ACG8AZQ3	Achromobacter xylosoxidans	278	208	68	74.8	296	93.2	5459042.8	-50876.5	97.46	2.54	0.0	0	0	0.457	0.9945			
+OCHR_49188_A6X105	Ochrobactrum anthropi ATCC 49188	278	207	71	74.5	297	93.6	-2748.7	-44128.3	96.74	3.26	0.0	0	0	0.431	0.9952	1.265	0.9211	93.5
