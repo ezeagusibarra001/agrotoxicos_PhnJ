@@ -1,0 +1,8 @@
+{
+  "max_evalue": 1e-10,
+  "min_cobertura_consulta_pct": 70.0,
+  "min_identidad_pct": 30.0,
+  "ortologia": "mejor hit recíproco contra proteoma de E. coli K-12",
+  "espacio_busqueda_secuencias": 45803,
+  "proteomas": 9
+}

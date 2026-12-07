@@ -1,0 +1,7 @@
+panel_id	accesion	organismo	genero	pident	qcovs	evalue	bitscore	length	slen	rbh	rbh_mejor_hit
+ECOLI_K12	P16688	Escherichia coli K-12	Escherichia	100.0	100.0	0.0	587.0	281	281	SI	P16688
+PANT_LMG5342	A0ACE3JHC5	Pantoea ananatis LMG 5342	Pantoea	89.338	97.0	0.0	516.0	272	282	SI	P16688
+AGRO_C58	A9CKM0	Agrobacterium fabrum C58	Agrobacterium	77.289	97.0	2.25e-163	455.0	273	300	SI	P16688
+CHLDO	WP_003507325.1	Agrobacterium tumefaciens CHLDO	Agrobacterium	76.923	97.0	6.17e-163	454.0	273	300	SI	P16688
+ACHR_XYL	A0ACG8AZQ3	Achromobacter xylosoxidans	Achromobacter	75.812	98.0	6.8e-163	454.0	277	296	SI	P16688
+OCHR_49188	A6X105	Ochrobactrum anthropi ATCC 49188	Ochrobactrum	76.471	97.0	4.8e-162	451.0	272	297	SI	P16688

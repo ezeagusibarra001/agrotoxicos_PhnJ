@@ -1,0 +1,6 @@
+filtro	secuencias
+hits crudos (E<=1e-3)	9
+F1 E-value <= 1e-10	9
+F2 cobertura >= 70%	6
+F3 identidad >= 30%	6
+F4 mejor hit recíproco = phnJ	6
