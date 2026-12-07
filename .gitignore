@@ -1,0 +1,23 @@
+# Entorno virtual de Python
+.venv/
+__pycache__/
+*.pyc
+
+# Datos derivados: los regenera scripts/02_buscar_homologos.py
+data/blastdb/
+
+# Proteomas descargados: los regenera scripts/01_descargar_datos.py
+# (su procedencia exacta queda registrada en data/raw/MANIFEST.tsv)
+data/proteomas/*.fasta
+data/proteomas/*.faa.gz
+
+# Binario de AutoDock Vina: lo baja scripts/00_instalar_herramientas.sh
+tools/vina
+
+# Guion de PyMOL generado al vuelo: lleva rutas absolutas de la máquina
+# donde se corrió. Lo reescribe scripts/06_figuras_estructurales.py.
+results/docking/pymol_figuras.py
+results/docking/poses/
+
+# Archivos temporales del sistema
+.DS_Store

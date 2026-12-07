@@ -1,0 +1,9 @@
+biopython==1.88
+matplotlib==3.11.2
+numpy==2.5.5
+OpenMM==8.6.1
+pandas==3.1.2
+pdbfixer @ git+https://github.com/openmm/pdbfixer.git@ef678254109cda7fb7d9d949a2d4ac2dce9ecb7a
+ramachandraw==2.0.0
+requests==2.34.2
+scipy==1.18.1
