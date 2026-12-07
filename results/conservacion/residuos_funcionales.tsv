@@ -1,0 +1,111 @@
+categoria	pos_consulta	residuo_consulta	columna_aln	secuencia	organismo	residuo_observado	estado	conservacion_columna
+sitio_sustrato	45	P	58	PANT_LMG5342_A0ACE3JHC5	Pantoea ananatis LMG 5342	P	identico	1.0
+sitio_sustrato	45	P	58	AGRO_C58_A9CKM0	Agrobacterium fabrum C58	P	identico	1.0
+sitio_sustrato	45	P	58	CHLDO_WP_003507325_1	Agrobacterium tumefaciens CHLDO	P	identico	1.0
+sitio_sustrato	45	P	58	ACHR_XYL_A0ACG8AZQ3	Achromobacter xylosoxidans	P	identico	1.0
+sitio_sustrato	45	P	58	OCHR_49188_A6X105	Ochrobactrum anthropi ATCC 49188	P	identico	1.0
+sitio_sustrato	46	Y	59	PANT_LMG5342_A0ACE3JHC5	Pantoea ananatis LMG 5342	Y	identico	1.0
+sitio_sustrato	46	Y	59	AGRO_C58_A9CKM0	Agrobacterium fabrum C58	Y	identico	1.0
+sitio_sustrato	46	Y	59	CHLDO_WP_003507325_1	Agrobacterium tumefaciens CHLDO	Y	identico	1.0
+sitio_sustrato	46	Y	59	ACHR_XYL_A0ACG8AZQ3	Achromobacter xylosoxidans	Y	identico	1.0
+sitio_sustrato	46	Y	59	OCHR_49188_A6X105	Ochrobactrum anthropi ATCC 49188	Y	identico	1.0
+sitio_sustrato	47	G	60	PANT_LMG5342_A0ACE3JHC5	Pantoea ananatis LMG 5342	G	identico	1.0
+sitio_sustrato	47	G	60	AGRO_C58_A9CKM0	Agrobacterium fabrum C58	G	identico	1.0
+sitio_sustrato	47	G	60	CHLDO_WP_003507325_1	Agrobacterium tumefaciens CHLDO	G	identico	1.0
+sitio_sustrato	47	G	60	ACHR_XYL_A0ACG8AZQ3	Achromobacter xylosoxidans	G	identico	1.0
+sitio_sustrato	47	G	60	OCHR_49188_A6X105	Ochrobactrum anthropi ATCC 49188	G	identico	1.0
+sitio_sustrato	48	W	61	PANT_LMG5342_A0ACE3JHC5	Pantoea ananatis LMG 5342	W	identico	1.0
+sitio_sustrato	48	W	61	AGRO_C58_A9CKM0	Agrobacterium fabrum C58	W	identico	1.0
+sitio_sustrato	48	W	61	CHLDO_WP_003507325_1	Agrobacterium tumefaciens CHLDO	W	identico	1.0
+sitio_sustrato	48	W	61	ACHR_XYL_A0ACG8AZQ3	Achromobacter xylosoxidans	W	identico	1.0
+sitio_sustrato	48	W	61	OCHR_49188_A6X105	Ochrobactrum anthropi ATCC 49188	W	identico	1.0
+sitio_sustrato	49	G	62	PANT_LMG5342_A0ACE3JHC5	Pantoea ananatis LMG 5342	G	identico	1.0
+sitio_sustrato	49	G	62	AGRO_C58_A9CKM0	Agrobacterium fabrum C58	G	identico	1.0
+sitio_sustrato	49	G	62	CHLDO_WP_003507325_1	Agrobacterium tumefaciens CHLDO	G	identico	1.0
+sitio_sustrato	49	G	62	ACHR_XYL_A0ACG8AZQ3	Achromobacter xylosoxidans	G	identico	1.0
+sitio_sustrato	49	G	62	OCHR_49188_A6X105	Ochrobactrum anthropi ATCC 49188	G	identico	1.0
+sitio_sustrato	50	T	63	PANT_LMG5342_A0ACE3JHC5	Pantoea ananatis LMG 5342	T	identico	1.0
+sitio_sustrato	50	T	63	AGRO_C58_A9CKM0	Agrobacterium fabrum C58	T	identico	1.0
+sitio_sustrato	50	T	63	CHLDO_WP_003507325_1	Agrobacterium tumefaciens CHLDO	T	identico	1.0
+sitio_sustrato	50	T	63	ACHR_XYL_A0ACG8AZQ3	Achromobacter xylosoxidans	T	identico	1.0
+sitio_sustrato	50	T	63	OCHR_49188_A6X105	Ochrobactrum anthropi ATCC 49188	T	identico	1.0
+sitio_sustrato	51	G	64	PANT_LMG5342_A0ACE3JHC5	Pantoea ananatis LMG 5342	G	identico	1.0
+sitio_sustrato	51	G	64	AGRO_C58_A9CKM0	Agrobacterium fabrum C58	G	identico	1.0
+sitio_sustrato	51	G	64	CHLDO_WP_003507325_1	Agrobacterium tumefaciens CHLDO	G	identico	1.0
+sitio_sustrato	51	G	64	ACHR_XYL_A0ACG8AZQ3	Achromobacter xylosoxidans	G	identico	1.0
+sitio_sustrato	51	G	64	OCHR_49188_A6X105	Ochrobactrum anthropi ATCC 49188	G	identico	1.0
+sitio_sustrato	107	R	120	PANT_LMG5342_A0ACE3JHC5	Pantoea ananatis LMG 5342	R	identico	1.0
+sitio_sustrato	107	R	120	AGRO_C58_A9CKM0	Agrobacterium fabrum C58	R	identico	1.0
+sitio_sustrato	107	R	120	CHLDO_WP_003507325_1	Agrobacterium tumefaciens CHLDO	R	identico	1.0
+sitio_sustrato	107	R	120	ACHR_XYL_A0ACG8AZQ3	Achromobacter xylosoxidans	R	identico	1.0
+sitio_sustrato	107	R	120	OCHR_49188_A6X105	Ochrobactrum anthropi ATCC 49188	R	identico	1.0
+sitio_sustrato	108	H	121	PANT_LMG5342_A0ACE3JHC5	Pantoea ananatis LMG 5342	H	identico	1.0
+sitio_sustrato	108	H	121	AGRO_C58_A9CKM0	Agrobacterium fabrum C58	H	identico	1.0
+sitio_sustrato	108	H	121	CHLDO_WP_003507325_1	Agrobacterium tumefaciens CHLDO	H	identico	1.0
+sitio_sustrato	108	H	121	ACHR_XYL_A0ACG8AZQ3	Achromobacter xylosoxidans	H	identico	1.0
+sitio_sustrato	108	H	121	OCHR_49188_A6X105	Ochrobactrum anthropi ATCC 49188	H	identico	1.0
+sitio_sustrato	124	Q	137	PANT_LMG5342_A0ACE3JHC5	Pantoea ananatis LMG 5342	Q	identico	1.0
+sitio_sustrato	124	Q	137	AGRO_C58_A9CKM0	Agrobacterium fabrum C58	Q	identico	1.0
+sitio_sustrato	124	Q	137	CHLDO_WP_003507325_1	Agrobacterium tumefaciens CHLDO	Q	identico	1.0
+sitio_sustrato	124	Q	137	ACHR_XYL_A0ACG8AZQ3	Achromobacter xylosoxidans	Q	identico	1.0
+sitio_sustrato	124	Q	137	OCHR_49188_A6X105	Ochrobactrum anthropi ATCC 49188	Q	identico	1.0
+sitio_sustrato	125	V	138	PANT_LMG5342_A0ACE3JHC5	Pantoea ananatis LMG 5342	V	identico	1.0
+sitio_sustrato	125	V	138	AGRO_C58_A9CKM0	Agrobacterium fabrum C58	V	identico	1.0
+sitio_sustrato	125	V	138	CHLDO_WP_003507325_1	Agrobacterium tumefaciens CHLDO	V	identico	1.0
+sitio_sustrato	125	V	138	ACHR_XYL_A0ACG8AZQ3	Achromobacter xylosoxidans	V	identico	1.0
+sitio_sustrato	125	V	138	OCHR_49188_A6X105	Ochrobactrum anthropi ATCC 49188	V	identico	1.0
+sitio_sustrato	126	P	139	PANT_LMG5342_A0ACE3JHC5	Pantoea ananatis LMG 5342	P	identico	1.0
+sitio_sustrato	126	P	139	AGRO_C58_A9CKM0	Agrobacterium fabrum C58	P	identico	1.0
+sitio_sustrato	126	P	139	CHLDO_WP_003507325_1	Agrobacterium tumefaciens CHLDO	P	identico	1.0
+sitio_sustrato	126	P	139	ACHR_XYL_A0ACG8AZQ3	Achromobacter xylosoxidans	P	identico	1.0
+sitio_sustrato	126	P	139	OCHR_49188_A6X105	Ochrobactrum anthropi ATCC 49188	P	identico	1.0
+sitio_sustrato	187	P	200	PANT_LMG5342_A0ACE3JHC5	Pantoea ananatis LMG 5342	P	identico	1.0
+sitio_sustrato	187	P	200	AGRO_C58_A9CKM0	Agrobacterium fabrum C58	P	identico	1.0
+sitio_sustrato	187	P	200	CHLDO_WP_003507325_1	Agrobacterium tumefaciens CHLDO	P	identico	1.0
+sitio_sustrato	187	P	200	ACHR_XYL_A0ACG8AZQ3	Achromobacter xylosoxidans	P	identico	1.0
+sitio_sustrato	187	P	200	OCHR_49188_A6X105	Ochrobactrum anthropi ATCC 49188	P	identico	1.0
+sitio_sustrato	206	G	219	PANT_LMG5342_A0ACE3JHC5	Pantoea ananatis LMG 5342	G	identico	1.0
+sitio_sustrato	206	G	219	AGRO_C58_A9CKM0	Agrobacterium fabrum C58	G	identico	1.0
+sitio_sustrato	206	G	219	CHLDO_WP_003507325_1	Agrobacterium tumefaciens CHLDO	G	identico	1.0
+sitio_sustrato	206	G	219	ACHR_XYL_A0ACG8AZQ3	Achromobacter xylosoxidans	G	identico	1.0
+sitio_sustrato	206	G	219	OCHR_49188_A6X105	Ochrobactrum anthropi ATCC 49188	G	identico	1.0
+sitio_sustrato	207	A	220	PANT_LMG5342_A0ACE3JHC5	Pantoea ananatis LMG 5342	A	identico	1.0
+sitio_sustrato	207	A	220	AGRO_C58_A9CKM0	Agrobacterium fabrum C58	A	identico	1.0
+sitio_sustrato	207	A	220	CHLDO_WP_003507325_1	Agrobacterium tumefaciens CHLDO	A	identico	1.0
+sitio_sustrato	207	A	220	ACHR_XYL_A0ACG8AZQ3	Achromobacter xylosoxidans	A	identico	1.0
+sitio_sustrato	207	A	220	OCHR_49188_A6X105	Ochrobactrum anthropi ATCC 49188	A	identico	1.0
+sitio_sustrato	208	G	221	PANT_LMG5342_A0ACE3JHC5	Pantoea ananatis LMG 5342	G	identico	1.0
+sitio_sustrato	208	G	221	AGRO_C58_A9CKM0	Agrobacterium fabrum C58	G	identico	1.0
+sitio_sustrato	208	G	221	CHLDO_WP_003507325_1	Agrobacterium tumefaciens CHLDO	G	identico	1.0
+sitio_sustrato	208	G	221	ACHR_XYL_A0ACG8AZQ3	Achromobacter xylosoxidans	G	identico	1.0
+sitio_sustrato	208	G	221	OCHR_49188_A6X105	Ochrobactrum anthropi ATCC 49188	G	identico	1.0
+sitio_sustrato	209	R	222	PANT_LMG5342_A0ACE3JHC5	Pantoea ananatis LMG 5342	R	identico	1.0
+sitio_sustrato	209	R	222	AGRO_C58_A9CKM0	Agrobacterium fabrum C58	R	identico	1.0
+sitio_sustrato	209	R	222	CHLDO_WP_003507325_1	Agrobacterium tumefaciens CHLDO	R	identico	1.0
+sitio_sustrato	209	R	222	ACHR_XYL_A0ACG8AZQ3	Achromobacter xylosoxidans	R	identico	1.0
+sitio_sustrato	209	R	222	OCHR_49188_A6X105	Ochrobactrum anthropi ATCC 49188	R	identico	1.0
+cluster_metalico	241	C	254	PANT_LMG5342_A0ACE3JHC5	Pantoea ananatis LMG 5342	C	identico	1.0
+cluster_metalico	241	C	254	AGRO_C58_A9CKM0	Agrobacterium fabrum C58	C	identico	1.0
+cluster_metalico	241	C	254	CHLDO_WP_003507325_1	Agrobacterium tumefaciens CHLDO	C	identico	1.0
+cluster_metalico	241	C	254	ACHR_XYL_A0ACG8AZQ3	Achromobacter xylosoxidans	C	identico	1.0
+cluster_metalico	241	C	254	OCHR_49188_A6X105	Ochrobactrum anthropi ATCC 49188	C	identico	1.0
+cluster_metalico	244	C	257	PANT_LMG5342_A0ACE3JHC5	Pantoea ananatis LMG 5342	C	identico	1.0
+cluster_metalico	244	C	257	AGRO_C58_A9CKM0	Agrobacterium fabrum C58	C	identico	1.0
+cluster_metalico	244	C	257	CHLDO_WP_003507325_1	Agrobacterium tumefaciens CHLDO	C	identico	1.0
+cluster_metalico	244	C	257	ACHR_XYL_A0ACG8AZQ3	Achromobacter xylosoxidans	C	identico	1.0
+cluster_metalico	244	C	257	OCHR_49188_A6X105	Ochrobactrum anthropi ATCC 49188	C	identico	1.0
+cluster_metalico	266	C	279	PANT_LMG5342_A0ACE3JHC5	Pantoea ananatis LMG 5342	C	identico	1.0
+cluster_metalico	266	C	279	AGRO_C58_A9CKM0	Agrobacterium fabrum C58	C	identico	1.0
+cluster_metalico	266	C	279	CHLDO_WP_003507325_1	Agrobacterium tumefaciens CHLDO	C	identico	1.0
+cluster_metalico	266	C	279	ACHR_XYL_A0ACG8AZQ3	Achromobacter xylosoxidans	C	identico	1.0
+cluster_metalico	266	C	279	OCHR_49188_A6X105	Ochrobactrum anthropi ATCC 49188	C	identico	1.0
+cluster_metalico	272	C	285	PANT_LMG5342_A0ACE3JHC5	Pantoea ananatis LMG 5342	C	identico	1.0
+cluster_metalico	272	C	285	AGRO_C58_A9CKM0	Agrobacterium fabrum C58	C	identico	1.0
+cluster_metalico	272	C	285	CHLDO_WP_003507325_1	Agrobacterium tumefaciens CHLDO	C	identico	1.0
+cluster_metalico	272	C	285	ACHR_XYL_A0ACG8AZQ3	Achromobacter xylosoxidans	C	identico	1.0
+cluster_metalico	272	C	285	OCHR_49188_A6X105	Ochrobactrum anthropi ATCC 49188	C	identico	1.0
+sitio_radical	32	G	45	PANT_LMG5342_A0ACE3JHC5	Pantoea ananatis LMG 5342	G	identico	1.0
+sitio_radical	32	G	45	AGRO_C58_A9CKM0	Agrobacterium fabrum C58	G	identico	1.0
+sitio_radical	32	G	45	CHLDO_WP_003507325_1	Agrobacterium tumefaciens CHLDO	G	identico	1.0
+sitio_radical	32	G	45	ACHR_XYL_A0ACG8AZQ3	Achromobacter xylosoxidans	G	identico	1.0
+sitio_radical	32	G	45	OCHR_49188_A6X105	Ochrobactrum anthropi ATCC 49188	G	identico	1.0
