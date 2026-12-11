@@ -100,7 +100,7 @@ estructural."*
 > escenario ideal, porque existe esa estructura y los candidatos se parecen entre
 > un setenta y seis y un ochenta y nueve por ciento.
 >
-> Los modelos dan entre noventa y siete y noventa y ocho por ciento de Ramachandran
+> Los modelos dan entre noventa y seis y noventa y ocho por ciento de Ramachandran
 > favorecida, con **cero atípicos y cero choques**. Ramachandran es como el codo:
 > una articulación solo dobla para donde puede, y si un modelo la dobla al revés
 > está mal sin necesidad de medir nada.
@@ -171,7 +171,11 @@ estructural."*
 >
 > El **rojo** es el glifosato que acoplamos nosotros. El naranja es el producto
 > cristalográfico, en la posición donde la estructura experimental dice que tiene
-> que estar. **Están uno encima del otro.**
+> que estar. El glifosato es más chico: diez átomos pesados contra diecisiete.
+> **Los diez caen a menos de dos ángstroms del producto**, y los centros están a
+> uno coma cinco. Ocupa la misma mitad del sitio, la del fosfonato, que es justo
+> donde está el enlace que la enzima rompe. Lo que sobra del naranja es el azúcar,
+> que el glifosato no tiene.
 >
 > Y fíjense en lo otro: parte de la bolsa la aporta la cadena celeste, que es otra
 > proteína. Ese es el hallazgo del que hablábamos: el sitio no es de PhnJ sola."

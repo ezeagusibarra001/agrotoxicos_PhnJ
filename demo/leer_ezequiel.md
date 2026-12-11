@@ -11,17 +11,23 @@ esperás. Al lado está la última frase de Franco, que es tu señal de entrada.
 Antes de empezar, tené abierta una terminal acá:
 
 ```bash
-cd ~/Desktop/agrotoxicos_PhnJ
+cd ~/Desktop/agrotoxicos_PhnJ && export LC_ALL=en_US.UTF-8 && clear
 ```
+
+Sin el `export LC_ALL`, las tablas con acentos salen desalineadas en el proyector.
+
+Abrí además una **segunda pestaña** con `Cmd+T`: es para PyMOL, que bloquea la
+terminal. Volvés a la primera con `Cmd+1`.
 
 ---
 
 ## 1. ABRÍS VOS
 
-**Ejecutá:**
+**Mostrá el README desde GitHub** (se ve renderizado; con `open` sale el
+markdown crudo):
 
-```bash
-open README.md
+```
+https://github.com/ezeagusibarra001/agrotoxicos_PhnJ
 ```
 
 > "Buenas. El trabajo es sobre biorremediación de glifosato en suelos argentinos.
@@ -114,7 +120,7 @@ open figures/fig2_conservacion_residuos.png
 >
 > La evolución deja cambiar la proteína en todos lados menos donde hace el trabajo."
 
-**Ahora ejecutá esto y seguí hablando mientras corre (tarda un minuto):**
+**Ahora ejecutá esto y seguí hablando mientras corre (tarda unos 15 segundos):**
 
 ```bash
 ./.venv/bin/python scripts/03_residuos_cataliticos.py
@@ -145,12 +151,15 @@ column -t -s$'\t' results/docking/control1_redocking.tsv
 
 **Y cuando pase a la estructura en 3D:**
 
+**Corré PyMOL en la SEGUNDA pestaña** (`Cmd+T`), porque bloquea la terminal y
+después necesitás la primera para el cierre:
+
 ```bash
 pymol demo/demo_sitio_activo.pse
 ```
 
 *(Rotá despacio con el mouse mientras Franco habla. Si te pide acercar,
-escribí en PyMOL: `zoom glifosato, 6`)*
+escribí en PyMOL: `zoom glifosato, 6`. Al terminar volvé con `Cmd+1`.)*
 
 **Tu señal de entrada:** Franco termina diciendo *"...el sitio no es de PhnJ
 sola."*
@@ -164,7 +173,7 @@ sola."*
 **Ejecutá:**
 
 ```bash
-head -3 data/raw/MANIFEST.tsv
+cut -f1,4,5 data/raw/MANIFEST.tsv | head -3 | column -t -s$'\t'
 ```
 
 > "Cada archivo que bajamos quedó registrado con su URL, su fecha, su tamaño y su
